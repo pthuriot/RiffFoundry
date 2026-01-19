@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Logs
+logs/
+
+# Output
+out/
+
+# User data
+data/
+gui_settings.json
+
+# Generated test MIDI files
+test_*.mid
+*.mid
+
+# IDE
+.vscode/
+.idea/
+
+# Temp files
+*.tmp

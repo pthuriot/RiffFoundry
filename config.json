@@ -1,0 +1,29 @@
+{
+  "app_name": "RiffFoundry",
+  "version": "0.1.0",
+  "debug": {
+    "enabled": true,
+    "log_to_console": true,
+    "log_file": "logs/rifffoundry_debug.log"
+  },
+  "generation": {
+    "default_bpm": 140,
+    "default_bars": 4,
+    "default_tuning": "Drop C",
+    "default_scale": "chromatic",
+    "batch_size": 8
+  },
+  "export": {
+    "midi_ppq": 480,
+    "include_drums": true,
+    "include_bass": true,
+    "auto_export_tab": false,
+    "output_dir": ""
+  },
+  "playback": {
+    "midi_device": "",
+    "metronome_enabled": true,
+    "count_in_bars": 1,
+    "loop_enabled": true
+  }
+}
